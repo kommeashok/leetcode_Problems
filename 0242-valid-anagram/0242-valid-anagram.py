@@ -1,29 +1,21 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        # s,t = list(s),list(t)
-        # s.sort()
-        # t.sort()
-        # if s==t:
-        #     return True
-        # else:
-        #     return False
+        seen = {}
+        for i in s:
+            if i in seen:
+                seen[i]+=1
+            else:
+                seen[i]= 1
+        freq = {}
+        for i in t:
+            if i in freq:
+                freq[i]+=1
+            else:
+                freq[i]=1
         
-        count = {}
-        for ch in s:
-            if ch in count:
-                count[ch]+=1
-            else:
-                count[ch]=1
-        for ch in t:
-            if ch in count:
-                count[ch]-=1
-            else:
-                count[ch]=-1
-        for ch in count:
-            if count[ch]!=0:
-                return False
-                break 
-        else:
+        if seen==freq:
             return True
-
+        else:
+            return False
+            
         
