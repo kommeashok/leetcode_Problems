@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/kommeashok/leetcode_Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/kommeashok/leetcode_Problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/kommeashok/leetcode_Problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/kommeashok/leetcode_Problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kommeashok/leetcode_Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/kommeashok/leetcode_Problems/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/kommeashok/leetcode_Problems/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kommeashok/leetcode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kommeashok/leetcode_Problems/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/kommeashok/leetcode_Problems/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/kommeashok/leetcode_Problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kommeashok/leetcode_Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kommeashok/leetcode_Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/kommeashok/leetcode_Problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/kommeashok/leetcode_Problems/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/kommeashok/leetcode_Problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kommeashok/leetcode_Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/kommeashok/leetcode_Problems/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/kommeashok/leetcode_Problems/tree/master/0912-sort-an-array) |
